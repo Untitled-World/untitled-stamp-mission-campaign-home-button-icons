@@ -1,0 +1,3 @@
+# untitled-stamp-mission-campaign-home-button-icons
+
+プロジェクトセカイのスタンプミッションキャンペーンのホームボタンアイコン（stamp_mission_campaign_home_button_icons）アセットを配置するリポジトリ。
