@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-stamp-mission-campaign-home-button-icons",
+  "kind": "stamp_mission_campaign_home_button_icons",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-stamp-mission-campaign-home-button-icons/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-stamp-mission-campaign-home-button-icons/",
+  "status": "ready"
+}
